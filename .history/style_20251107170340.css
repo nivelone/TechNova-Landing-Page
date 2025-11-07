@@ -1,0 +1,28 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  color: black;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  gap: 15px;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  justify-items: flex-start;
+}
+
+.navbar div a {
+  text-decoration: none;
+  color: black;
+}

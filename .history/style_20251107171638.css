@@ -1,0 +1,36 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  color: black;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  width: 100%;
+  border-bottom: 0.5px solid rgb(0, 0, 0, 0.5);
+  background-color: oklch(88.5% 0.062 18.334);
+}
+
+.links-center {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex: 1;
+  margin-right: 60px;
+}
+
+.logo-left {
+  margin-left: auto;
+}
+
+.navbar div a {
+  text-decoration: none;
+  color: black;
+}
